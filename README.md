@@ -11,4 +11,5 @@ A Python tool to extract, deduplicate, and filter binding affinities from large-
 ## Features
 - **Deduplication:** Keeps only the best binding pose for each compound.
 - **Artifact Removal:** Automatically filters out unrealistic energy scores (e.g., > -15.0 kcal/mol) often caused by atom clashes.
+
 - **Scientific Cut-off:** Focuses on high-affinity leads (default -6.0 to -15.0 kcal/mol).
